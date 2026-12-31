@@ -10,6 +10,7 @@ Original file is located at
 print("ATTENDANCE CALCULATION SYSTEM")
 print()
 name = input("Enter student name: ")
+course = input("Enter your course name: ")
 
 while True:
     total_classes = int(input("Enter total classes held: "))
@@ -31,6 +32,7 @@ percentage = (attended_classes / total_classes) * 100
 
 print()
 print("Student Name:", name)
+print("Course Name:" , course)
 print("Attendance Percentage:", percentage, "%")
 
 if percentage >= 75:
